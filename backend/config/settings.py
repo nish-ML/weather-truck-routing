@@ -99,12 +99,10 @@ DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 # CORS configuration for Vercel frontend & local development
 CORS_ALLOWED_ORIGINS = [
-    origin.strip().rstrip("/")
-    for origin in os.environ.get(
-        "CORS_ALLOWED_ORIGINS",
-        "https://weather-truck-routing-psi-seven.vercel.app,http://localhost:5173,http://127.0.0.1:5173",
-    ).split(",")
-    if origin.strip()
+    "https://weather-truck-routing-rosy.vercel.app",
+    "https://weather-truck-routing-psi-seven.vercel.app",
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
 ]
 
 # Optional fallback if you want to allow any origin while testing:
